@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TabArk counter</title>
+</head>
+<body>
+  <h1>TabArk counter</h1>
+  <button id="count-btn" type="button">Count</button>
+  <p>Clicks: <span id="count">0</span></p>
+  <script src="counter.js"></script>
+  <script>
+    const countBtn = document.getElementById('count-btn');
+    const countSpan = document.getElementById('count');
+    countBtn.addEventListener('click', () => {
+      countSpan.textContent = increment(Number(countSpan.textContent));
+    });
+  </script>
+</body>
+</html>
